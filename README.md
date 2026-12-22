@@ -1,46 +1,47 @@
-# SEISHIN TEAM S.R.L. — Cross-Platform Desktop & Mobile Software
+# SEISHIN TEAM S.R.L. — Cross-Platform Desktop, Broadcast & Diagnostic Software
 
-Independent European software engineering studio (**Sfântu Gheorghe, Romania, EU** · D-U-N-S `503402528`) building fast, privacy-first, local-first utilities for **Windows 10/11**, **macOS (Apple Silicon M1–M4 & Intel)**, **Android**, and **iOS / iPadOS**.
+Independent European software engineering studio (**Sfântu Gheorghe, Romania, EU** · D-U-N-S `503402528`) building fast, privacy-first, native hardware-accelerated software for **Windows 10/11 (`x64`)**, **macOS (`Apple Silicon M1–M4` & `Intel`)**, **iOS / iPadOS / watchOS**, and **Android**.
 
-Zero ad networks · Zero cloud file uploads · Native signed binaries across official app stores.
+Zero ad networks · Zero mandatory cloud uploads · Official signed & notarized releases across Microsoft Store, Apple App Store, Google Play, and direct verified downloads.
+
+---
+
+## 🎙️ Broadcast, Visual Radio & Video Podcast Production
+
+### [RadiStage Live Pro v1.1.0 — 4-Camera Visual Radio, Podcast & Dual Simulcast Studio](https://radistage.live/en/)
+All-in-one native broadcast production desk for **macOS (`Apple Silicon M1–M4`, Apple Notarized)** and **Windows 11 (`x64`)** in **36 native UI languages**, proven in daily 24/7 FM radio studio production (**Sepsi Rádió 98.5 FM**):
+- **4 Hybrid Cameras + QR Wireless Smartphone Cameras:** Combine USB webcams, HDMI capture cards, and wireless Wi-Fi iPhone/Android cameras via QR code (`30 FPS` WebCodecs H.264, zero phone app install needed).
+- **4G/5G Remote Browser Guests with Automatic Mix-Minus:** Zero-echo per-guest Mix-Minus plus physical FM console monitor output with **self-mic mute**.
+- **Single-Encode Dual Simulcast (`~11–14%` CPU on Apple M1):** Simultaneous **YouTube Live RTMPS** + **Facebook Live RTMPS** + crash-safe local `1080p fMP4` recording, live audience chat polls (`A/B/C/D`), comment prize draws, video editor & scheduled playout.
+- 🌐 **Website & 7-Day Unrestricted Free Trial:** [https://radistage.live/en/](https://radistage.live/en/)
+- 📦 **GitHub Release & PAD 4.0 Hub:** [Seishin2025/visual-radio-podcast-simulcast-studio-mac-windows](https://github.com/Seishin2025/visual-radio-podcast-simulcast-studio-mac-windows)
+
+---
+
+## 🛡️ Hybrid IP, RTSP/ONVIF & USB Security Camera Viewing
+
+### [SightWall Camera Pro v2.0.0 — Hybrid Multi-Camera Wall for Mac, Windows 11 & Mobile](https://sightwallcamera.com/en/)
+Hardware-accelerated local security camera viewing wall for **TP-Link Tapo, Reolink, Hikvision, Dahua, Amcrest, Lorex, Ubiquiti UniFi Protect, Axis, ONVIF/RTSP IP cameras, DVR/NVRs, and local USB/HDMI cameras** in **36 native languages**:
+- **Smart Sub-Stream Grid & Local MP4 Recording:** Ultra-low CPU/GPU grid monitoring with double-click HD zoom, `100%` local MP4 recording (zero cloud fees), unlimited 6-camera Demo Wall + 3-day free live trial, and **100% free** iPhone/iPad/Apple Watch/Android QR companion sync.
+- 🌐 **Website & Downloads:** [https://sightwallcamera.com/en/](https://sightwallcamera.com/en/)
+- 🪟 **Microsoft Store (`9P1LXWSX519R`):** [https://apps.microsoft.com/detail/9P1LXWSX519R](https://apps.microsoft.com/detail/9P1LXWSX519R)
+- 🍎 **Apple App Store (`6757719977`):** [https://apps.apple.com/app/id6757719977](https://apps.apple.com/app/id6757719977)
+- 🤖 **Google Play Companion:** [https://play.google.com/store/apps/details?id=com.streamgrid.app](https://play.google.com/store/apps/details?id=com.streamgrid.app)
+- 📦 **GitHub Release Hub:** [Seishin2025/rtsp-onvif-camera-viewer-mac-windows](https://github.com/Seishin2025/rtsp-onvif-camera-viewer-mac-windows)
 
 ---
 
 ## 🖨️ Printer Diagnostics & Hardware Maintenance
 
-### [InkDiag Studio v3.3 — Epson EcoTank Waste Ink Pad Counter Reader & Reset](https://inkdiag.com/en/)
-Clean-room USB diagnostic studio (IEEE Std 1284.4) for **216 Epson EcoTank models** (**126 Write-Verified EEPROM Reset models** incl. `ET-2720`, `ET-2810`, `ET-2820`, `ET-4800`, `L3250`, `L3210`, `L3150`, `L3270`, `L5290` + **90 Forever-Free Read-Only** diagnostic models).
-- **100% Free ($0) USB Counter Check:** Read exact **Main Pad** vs. **Borderless Platen Pad** percentages, live `@BDC ST2` fault codes (`E-11`, *"A printer's ink pad is at the end of its service life"*, alternating red LEDs), true page odometer, A4 PDF Condition Sheet, Counter Sentinel, and local Repair Shop Work Orders.
-- **Official Downloads:**
-  - 🌐 **Web & Free Downloads:** [https://inkdiag.com/en/downloads](https://inkdiag.com/en/downloads)
-  - 🪟 **Microsoft Store (Windows 10/11):** [https://apps.microsoft.com/detail/9NQSJWRV9NCW](https://apps.microsoft.com/detail/9NQSJWRV9NCW)
-  - 🍎 **macOS Universal2 (Apple Notarized M1–M4 & Intel):** [https://inkdiag.com/en/macos-epson-ink-pad-reset](https://inkdiag.com/en/macos-epson-ink-pad-reset)
-  - 📦 **SHA-256 Verified Binaries & Docs:** [Seishin2025/epson-waste-ink-pad-reset-mac-windows](https://github.com/Seishin2025/epson-waste-ink-pad-reset-mac-windows) · [Reference Docs](https://seishin2025.github.io/epson-waste-ink-pad-reset-mac-windows/)
+### [InkDiag Studio v3.4.5 — Epson & Canon USB Waste-Ink Pad Counter Reader & E-11 Reset](https://inkdiag.com/en/)
+Clean-room USB diagnostic utility (`IEEE Std 1284.4`) across **713+ printer profiles** (**654+ write-verified EEPROM reset models** including `ET-2800`, `ET-2850`, `ET-2720`, `ET-2810`, `ET-4800`, `L3250`, `L3210`, `L3150`, `L5290`, Canon `G-series`):
+- **100% Free (`$0`) USB Diagnostic Check:** Read exact Main & Borderless Platen Pad percentages, live `@BDC ST2` hardware fault codes (`E-11`, `034004`), true page odometer, A4 PDF Condition Sheet, and built-in **Chipped Maintenance Box Guard** (`C9344` / `T04D1` / `MC-G02` pre-purchase warning).
+- 🌐 **Website & Free Downloads:** [https://inkdiag.com/en/downloads](https://inkdiag.com/en/downloads)
+- 🪟 **Microsoft Store (`9NQSJWRV9NCW`):** [https://apps.microsoft.com/detail/9NQSJWRV9NCW](https://apps.microsoft.com/detail/9NQSJWRV9NCW)
+- 📦 **GitHub Release & Knowledge Base:** [Seishin2025/epson-waste-ink-pad-reset-mac-windows](https://github.com/Seishin2025/epson-waste-ink-pad-reset-mac-windows)
 
 ---
 
-## 🪟🍎📱 Creative, Field Inspection, Document Privacy & Media Utilities
-
-| Application | Core Purpose | Official Store Links |
-| :--- | :--- | :--- |
-| **Handovio: Field Job Reports** | **100% offline contractor & field service handover report studio** — before/after photo checklists, customer & technician e-signatures, and branded A4 PDF work orders. | [App Store (iOS/iPadOS)](https://apps.apple.com/us/app/id6827016132) · [Google Play](https://play.google.com/store/apps/details?id=com.seishin.handovio) |
-| **PosterGrid Poster Print** | Slice any photo, pattern, or classroom chart into a multi-page **A3 / A2 / A1 / A0 giant poster PDF** with precision glue overlap margins and dashed trim guides for standard A4 / US Letter printers. | [Microsoft Store (Win 10/11)](https://apps.microsoft.com/detail/9P8LK6ZKKF2S) · [App Store](https://apps.apple.com/us/app/postergrid/id6756847747) · [Google Play](https://play.google.com/store/apps/details?id=com.seishin.postergrid) |
-| **FlowMark Batch Watermark** | **100% offline batch photo watermarker** with custom text, transparent PNG logos, and full-frame diagonal Tile Shield protection for photographers and e-commerce sellers. | [Microsoft Store (Win 10/11)](https://apps.microsoft.com/detail/9NL62X2L6HF3) · [Mac App Store](https://apps.apple.com/us/app/flowmark/id6756682971?mt=12) · [Google Play](https://play.google.com/store/apps/details?id=com.seishin.flowmark) |
-| **CargoPane Dual-Pane File & FTP Manager** | Fast **dual-pane native file commander & FTP / FTPS transfer manager** with side-by-side directory sync, batch rename, and saved server bookmarks. | [Microsoft Store (Win 10/11)](https://apps.microsoft.com/detail/9PFH1N3C13FC) · [Mac App Store](https://apps.apple.com/us/app/cargopane/id6757705133?mt=12) |
-| **IDVault Scan** | **100% offline ID card, driver license & passport KYC watermark studio** — true 1:1 front/back A4 layout, sensitive serial number redaction, diagonal anti-fraud watermarks, and `< 500 KB` bank upload cap. | [Microsoft Store (Win 10/11)](https://apps.microsoft.com/detail/9N1TJF23LJWC) · [Google Play](https://play.google.com/store/apps/details?id=com.seishin.idvault) |
-| **ImageLeaf PRO Photo Studio** | Offline **photo studio, EXIF inspector & batch image converter** (`JPG`, `PNG`, `WEBP`, `BMP`, `TIFF`) with non-destructive exposure/color grading and preset filters. | [Microsoft Store (Win 10/11)](https://apps.microsoft.com/detail/9PNZP9PK26JF) · [Mac App Store](https://apps.apple.com/us/app/imageleaf-pro/id6756821121?mt=12) · [Google Play](https://play.google.com/store/apps/details?id=com.seishin.imageleaf) |
-| **SoundTag: MP3 ID3 Tag Editor** | Offline **Dual ID3v2.3 + ID3v1 MP3 metadata editor**, batch album tagger, high-res `APIC` cover art embedder, and smart `Tag → Filename` renamer for car stereos & DJ decks. | [Microsoft Store (Win 10/11)](https://apps.microsoft.com/detail/9N14WJTQXZ4Z) · [App Store (iOS & Mac)](https://apps.apple.com/us/app/soundtag-mp3-pro/id6756709593) · [Google Play](https://play.google.com/store/apps/details?id=com.seishin.soundtag) |
-| **MelodyBox Offline MP3 Player** | Clean, zero-ads local **MP3 / FLAC / WAV / M4A folder audio player** with embedded cover art, spectrum visualizer, A-B loop, and `.m3u8` playlist management. | [Microsoft Store (Win 10/11)](https://apps.microsoft.com/detail/9N8MNFTSJ50D) · [Mac App Store](https://apps.apple.com/us/app/melodybox-player-mp3/id6756696658?mt=12) · [iOS App Store](https://apps.apple.com/us/app/melodybox-player/id6756670266) · [Google Play](https://play.google.com/store/apps/details?id=com.seishin.melodybox) |
-| **Seishin Flow Pro Teleprompter** | Offline **camera-overlay & studio teleprompter** with smooth WPM auto-scroll, eye-line guide, and hardware beam-splitter mirror flip. | [Microsoft Store (Win 10/11)](https://apps.microsoft.com/detail/9N84C1J6JS7F) · [App Store](https://apps.apple.com/us/app/seishin-flow/id6756881690) · [Google Play](https://play.google.com/store/apps/details?id=com.seishin.flow) |
-| **SudokuVault: Offline Sudoku** | Zero-ads **9×9 logic Sudoku studio** with 4 unique-solution difficulty levels, pencil notes, smart hints, and printable puzzle sheets. | [Microsoft Store (Win 10/11)](https://apps.microsoft.com/detail/9PGNCZSF2X8Q) · [App Store](https://apps.apple.com/us/app/sudokuvault/id6756920572) · [Google Play](https://play.google.com/store/apps/details?id=com.seishin.sudokuvault) |
-| **RingCut: MP3 Ringtone Maker** | Offline **waveform MP3 / M4A audio trimmer & ringtone cutter** with precision fade-in/fade-out controls. | [Google Play](https://play.google.com/store/apps/details?id=com.seishin.ringcut) |
-| **SightWall Camera** | Multi-camera RTSP / ONVIF live monitoring video wall for desktops and security installers. | [Official Website](https://sightwallcamera.com) · [Microsoft Store](https://apps.microsoft.com/detail/9P1LXWSX519R) |
-
----
-
-## 🏢 Publisher & Support
-
-- **Developer & Licensor:** SEISHIN TEAM S.R.L. (CUI: `29043905` · Reg. Com.: `J14/242/29.08.2011` · Romania, EU)
-- **Corporate Portal:** [https://seishin.team](https://seishin.team)
-- **YouTube Demonstrations:** [@SeishinTeam](https://www.youtube.com/@SeishinTeam)
-- **Support:** `info@seishin.team`
+## 🏢 Corporate & Support Contact
+- **Developer:** `SEISHIN TEAM S.R.L.` (European Union · [https://seishin.team](https://seishin.team))
+- **YouTube Official Channel:** [SEISHIN Software Official](https://www.youtube.com/channel/UCZvIUae02y7BPOQjpUqeqfQ)
